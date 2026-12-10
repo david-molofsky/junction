@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react';
+import type { LucideIcon } from 'lucide-react';
 import { Activity, Bell, CalendarDays, Check, ChevronDown, ChevronLeft, ChevronRight, CircleHelp, ClipboardList, LayoutDashboard, ListTodo, Moon, Plus, Search, Settings, Sun, TrainFront, Users, Waypoints, X } from 'lucide-react';
 
 type Page = 'Dashboard' | 'My Work' | 'Requests' | 'Reports' | 'Roadmap' | 'Backlog' | 'Delivery' | 'Updates' | 'Settings';
@@ -15,7 +16,7 @@ const products = [
   { name: 'Service Operations', desc: 'Operational tools, service information and disruption response.', progress: 42, health: 'At risk', color: '#f2a65a', tag: 'SO' },
   { name: 'Commercial & Revenue', desc: 'Ticketing, payments and revenue management.', progress: 81, health: 'On track', color: '#9b8afb', tag: 'CR' }
 ];
-const navGroups: { title: string; items: { label: Page; icon: typeof LayoutDashboard }[] }[] = [
+const navGroups: { title: string; items: { label: Page; icon: LucideIcon }[] }[] = [
   { title: 'WORKSPACE', items: [{ label: 'Dashboard', icon: LayoutDashboard }, { label: 'My Work', icon: ListTodo }, { label: 'Requests', icon: ClipboardList }, { label: 'Reports', icon: Activity }] },
   { title: 'PRODUCT', items: [{ label: 'Roadmap', icon: Waypoints }, { label: 'Backlog', icon: ClipboardList }, { label: 'Delivery', icon: Check }, { label: 'Updates', icon: Bell }] }
 ];
